@@ -70,7 +70,7 @@ done
 
       printf '\033[?2026h\033[H%s\033[K\033[J\033[?2026l' "${output//$'\n'/$'\033[K\n'}"
 
-      sleep 0.10
+      sleep 0.025
     done
   done
 )
