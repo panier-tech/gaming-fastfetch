@@ -52,7 +52,8 @@ FASTFETCH=/path/to/fastfetch ./fastfetch-gaming.sh
 
 ## Article
 
-実装の詳しい解説の記事はアドカレで公開予定です。
+実装の詳しい解説の以下の記事を参照。
+https://ceesta.net/articles/gaming-fastfetch/
 
 ## License
 
